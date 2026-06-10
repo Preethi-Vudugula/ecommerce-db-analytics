@@ -1,0 +1,9 @@
+.Rhistory
+.RData
+.Rproj.user/
+.env
+*.sqlite
+*.db
+.DS_Store
+__pycache__/
+*.log
